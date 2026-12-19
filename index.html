@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>辐射：新维加斯｜全流程跳转索引</title>
+<style>
+:root{color-scheme:light;--ink:#252a25;--muted:#535f55;--deep:#17271f;--link:#155c40;--line:#cbd6cc;--paper:#f7f8f3;--panel:#edf2e9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+header{background:var(--deep);color:#f6faf6;padding:2.75rem 1.2rem 2rem}
+main,.wrap{width:min(100%,68rem);margin:auto}
+main{padding:1.3rem 1.2rem 4rem}
+h1{font-size:clamp(1.7rem,4.5vw,3.2rem);line-height:1.15;margin:.32rem 0 .8rem}
+h2{font-size:1.23rem;margin:1.8rem 0 .65rem;scroll-margin-top:1rem}
+.meta{margin:0;color:#c3d4c7}
+header a{color:#b9e6cb}
+header p{margin:.45rem 0}
+a{color:var(--link);text-underline-offset:.18em}
+button,input{font:inherit}
+.controls{padding:1rem;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.mode{display:flex;gap:.5rem;margin-bottom:.9rem}
+button{border:1px solid #99ad9e;border-radius:7px;padding:.4rem .85rem;background:white;color:var(--deep);cursor:pointer}
+button[aria-pressed=true]{background:#21543d;color:white;border-color:#21543d}
+label{display:block;font-weight:650;margin-bottom:.3rem}
+.search{display:flex;gap:.5rem}
+input{width:100%;min-width:0;border:1px solid #99ad9e;background:white;border-radius:7px;padding:.55rem .7rem}
+.status{margin:.6rem 0 0;color:var(--muted);font-size:.9rem}
+nav{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.4rem .6rem}
+nav a{border:1px solid var(--line);border-radius:6px;padding:.25rem .5rem;font-size:.88rem;background:white}
+details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:.54rem 0}
+summary{padding:.55rem .72rem;cursor:pointer;font-weight:650}
+summary span{font-size:.88em;font-weight:400;color:var(--muted);margin-left:.5rem}
+ol{padding:0;margin:0;list-style:none}
+.entry{border-top:1px solid var(--line);padding:.62rem 0;display:grid;grid-template-columns:5.7rem 1fr;align-items:baseline;gap:.2rem .35rem}
+details .entry{padding-inline:.7rem}
+.time{font:700 .98rem/1.5 ui-monospace,monospace;white-space:nowrap}
+.entry strong{display:block}
+.time-block{min-width:0}
+.copy-time{display:block;margin-top:.25rem;border:0;background:none;padding:0;color:var(--link);font-size:.78rem;text-decoration:underline;text-underline-offset:.16em;text-align:left}
+.chrome-help{margin-top:.8rem;background:transparent}
+.watch-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(20rem,38%);gap:1.3rem;align-items:start}
+.watch-layout[data-player=false]{display:block}
+.player-panel{grid-column:2;grid-row:1;position:sticky;top:.7rem;margin-top:1rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;z-index:1}
+.player-panel h2{margin:0;padding:.55rem .75rem;font-size:1rem}
+.player-frame{background:#17271f;aspect-ratio:16/9;min-height:200px}
+.player-frame iframe{display:block;width:100%;height:100%;border:0}
+.player-panel p{margin:.45rem .75rem;font-size:.88rem}
+.player-panel a{display:block;margin:.4rem .75rem .62rem;font-size:.86rem}
+[hidden]{display:none!important}
+#results{grid-column:1;grid-row:1;min-width:0}
+@media(max-width:760px){
+  .watch-layout{display:block}
+  .player-panel{top:0;margin-bottom:.65rem}
+  .player-frame{max-height:40vh}
+  .watch-layout h2{scroll-margin-top:min(60vw,48vh)}
+}
+.chrome-help p{margin:0;padding:.05rem .72rem .7rem;color:var(--muted);font-size:.9rem}
+.note{margin:.1rem 0}
+.tags{font-size:.82rem;display:flex;flex-wrap:wrap;gap:.12rem .55rem;margin-top:.18rem}
+.tag{font:inherit;background:none;padding:0;border:0;border-radius:0;text-decoration:underline;text-underline-offset:.18em;color:var(--link)}
+button:hover,a:hover{filter:brightness(.82)}
+:focus-visible{outline:2px solid #1d8154;outline-offset:3px}
+footer{margin-top:2rem;border-top:1px solid var(--line);padding-top:.8rem;color:var(--muted);font-size:.9rem}
+@media(max-width:550px){header{padding-top:1.6rem}.entry{grid-template-columns:4.65rem 1fr}.time{font-size:.88rem}}
+</style>
+<header>
+  <div class="wrap">
+    <p class="meta">MKIceAndFire · 11:00:20 · 165 个跳转点</p>
+    <h1>辐射：新维加斯<br>全流程跳转索引</h1>
+    <p>点任意时间，在页面里的 YouTube 播放器观看对应片段。含结局剧透。</p>
+    <p><a href="https://www.youtube.com/watch?v=LWyesA1qO-I" target="_blank" rel="noopener noreferrer">YouTube 原视频</a> · <a href="en.html" lang="en" hreflang="en">English</a></p>
+  </div>
+</header>
+<main>
+  <div class="controls">
+    <div class="mode" role="group" aria-label="索引方式">
+      <button type="button" id="story" aria-pressed="true">按剧情</button>
+      <button type="button" id="people" aria-pressed="false">按人物 / 势力</button>
+    </div>
+    <label for="query">搜索人物、任务、地点或时间</label>
+    <div class="search">
+      <input type="search" id="query" placeholder="例如 本尼、Yes Man、22 号避难所、40:28" aria-controls="results">
+      <button type="button" id="clear">清空</button>
+    </div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </div>
+  <details class="chrome-help">
+    <summary>如果从原视频页打开又跳到其他位置</summary>
+    <p>在 YouTube 视频简介点「更多」→「显示字幕」。复制索引里的时间，在 Chrome 按 ⌘F（Windows 为 Ctrl+F）查找。按 Esc 关闭查找，再点字幕面板里匹配的时间。</p>
+  </details>
+  <nav id="sections" aria-label="剧情分段"></nav>
+  <div class="watch-layout" id="watch-layout" data-player="false">
+    <aside class="player-panel" id="player-panel" aria-label="YouTube 播放器" hidden>
+      <h2 id="playing-title">YouTube 播放器</h2>
+      <div class="player-frame" id="player-frame"></div>
+      <p id="playing-status" aria-live="polite">正在加载播放器…</p>
+      <a id="watch-source" href="https://www.youtube.com/watch?v=LWyesA1qO-I" target="_blank" rel="noopener noreferrer">YouTube 原视频</a>
+    </aside>
+    <div id="results"></div>
+  </div>
+  <noscript><p>请启用 JavaScript 以打开剧情与人物索引。</p></noscript>
+  <footer>时间点来自视频的公开字幕。人物索引也收录有剧情意义的提及和录音。跑图或战斗缺少对白时，跳转点取附近可定位的字幕。 <a href="https://www.youtube.com/watch?v=LWyesA1qO-I" target="_blank" rel="noopener noreferrer">YouTube 原视频</a></footer>
+</main>
+<script type="application/json" id="data">{"sections": [{"label": "开场与清泉镇（Goodsprings）", "entries": [{"time": "0:00", "seconds": 0, "title": "片头与开场演出", "tags": ["序幕"], "note": "影片开头。旁白从 1:24 开始。", "enTitle": "Opening sequence", "enNote": "The opening cinematic. The narration begins at 1:24."}, {"time": "1:24", "seconds": 84, "title": "大战、避难所与战后莫哈维", "tags": ["序幕"], "note": "旁白交代核战后的重建、NCR 东进和胡佛大坝的战略地位。", "enTitle": "The Great War, the Vaults, and the postwar Mojave", "enNote": "The narrator describes reconstruction after the war, the NCR's expansion east, and the importance of Hoover Dam."}, {"time": "2:44", "seconds": 164, "title": "凯撒军团与第一次胡佛大坝之战", "tags": ["凯撒", "NCR"], "note": "旁白介绍军团的崛起与两大阵营的对峙。", "enTitle": "Caesar's Legion and the First Battle of Hoover Dam", "enNote": "The opening narration explains how the Legion rose and came into conflict with the NCR."}, {"time": "3:43", "seconds": 223, "title": "墓地伏击：本尼拦下信使", "tags": ["本尼", "大汗帮"], "note": "从墓地对话开始；信使被夺走包裹，关键一句在 4:26。", "enTitle": "Graveyard ambush: Benny intercepts the Courier", "enNote": "Benny takes the package from the Courier. His parting line comes at 4:26."}, {"time": "4:57", "seconds": 297, "title": "在米切尔医生家醒来", "tags": ["米切尔医生"], "note": "医生检查伤势、确认姓名和身份，5:33 自我介绍。", "enTitle": "Waking up at Doc Mitchell's house", "enNote": "The doctor checks your injuries and asks who you are. He introduces himself at 5:33."}, {"time": "6:39", "seconds": 399, "title": "用活力测试机设定 SPECIAL", "tags": ["米切尔医生"], "note": "医生让信使操作测试机，随后评论结果。", "enTitle": "Setting SPECIAL attributes with the Vigor Tester", "enNote": "Doc Mitchell asks the Courier to use the machine and comments on the results."}, {"time": "7:50", "seconds": 470, "title": "词语联想、问卷与能力检查", "tags": ["米切尔医生"], "note": "从属性测试结果过渡到问答，10:03 查看结果。", "enTitle": "Word association, questionnaire, and aptitude test", "enNote": "The SPECIAL test gives way to a series of questions. The results come up at 10:03."}, {"time": "10:43", "seconds": 643, "title": "填写病历，完成角色设定", "tags": ["米切尔医生"], "note": "医生让信使填写最后一张表，12:37 准备送客。", "enTitle": "Filling out the medical form and finishing character creation", "enNote": "The doctor asks the Courier to finish the paperwork and offers to show them out at 12:37."}, {"time": "12:58", "seconds": 778, "title": "归还铂金芯片字条，交付 Pip-Boy", "tags": ["米切尔医生"], "note": "医生交代随身字条，并在 13:07 介绍哔哔小子。", "enTitle": "The Platinum Chip note and the Pip-Boy", "enNote": "Doc Mitchell returns the note found on the Courier and introduces the Pip-Boy at 13:07."}, {"time": "15:03", "seconds": 903, "title": "维克托解释自己如何救出信使", "tags": ["维克托"], "note": "机器人以牛仔口吻打招呼；16:13 说明自己的型号。", "enTitle": "Victor explains how he rescued the Courier", "enNote": "The robot greets the Courier in his cowboy drawl. He gives his model number at 16:13."}, {"time": "17:44", "seconds": 1064, "title": "认识老皮特", "tags": ["老皮特"], "note": "闲聊淘荒生涯、当地危险与炸药。", "enTitle": "Meeting Easy Pete", "enNote": "Pete talks about prospecting, local dangers, and dynamite."}, {"time": "21:07", "seconds": 1267, "title": "杂货店老板介绍补给和周边势力", "tags": ["切特"], "note": "商人认出信使，谈到镇上的商品与大汗帮。", "enTitle": "Chet's general store and the local factions", "enNote": "The merchant recognizes the Courier and talks about supplies and the Great Khans."}, {"time": "23:44", "seconds": 1424, "title": "桑妮与夏延：射击训练", "tags": ["桑妮·斯迈尔斯", "夏延"], "note": "从酒馆见面开始；24:51 点评打瓶子的姿势。", "enTitle": "Sunny and Cheyenne: target practice", "enNote": "Meet them at the saloon. Sunny gives feedback on shooting the bottles at 24:51."}, {"time": "26:18", "seconds": 1578, "title": "去水源地清理壁虎", "tags": ["桑妮·斯迈尔斯", "夏延"], "note": "接着进行实战，学习在野外对付壁虎。", "enTitle": "Clearing geckos from the water sources", "enNote": "The shooting lesson continues in the field with an encounter with geckos."}, {"time": "29:39", "seconds": 1779, "title": "采集两种草药", "tags": ["桑妮·斯迈尔斯"], "note": "说明赞德根与布洛克花的位置；采集部分有较长的无对白路段。", "enTitle": "Gathering two ingredients", "enNote": "Sunny explains where to find xander root and broc flower. The actual gathering has long stretches without dialogue."}, {"time": "39:11", "seconds": 2351, "title": "营火制作治疗粉", "tags": ["桑妮·斯迈尔斯"], "note": "交草药并开始制作，40:08 她请信使去找酒馆老板特鲁迪。", "enTitle": "Making healing powder at a campfire", "enNote": "Turn in the ingredients and try the recipe. At 40:08 Sunny suggests meeting the bartender, Trudy."}, {"time": "40:28", "seconds": 2428, "title": "问去普里姆的路，顺带学开锁", "tags": ["桑妮·斯迈尔斯"], "note": "40:33 给出东南方向与过山车地标；41:04 提到学校保险柜。", "enTitle": "Asking the way to Primm and getting lockpicking advice", "enNote": "At 40:33 Sunny gives directions using the roller coaster as a landmark. She mentions the schoolhouse safe at 41:04."}, {"time": "45:52", "seconds": 2752, "title": "乔·科布威胁特鲁迪交出林戈", "tags": ["乔·科布", "特鲁迪", "林戈"], "note": "火药帮和清泉镇的冲突在酒馆公开爆发。", "enTitle": "Joe Cobb threatens Trudy over Ringo", "enNote": "The standoff between the Powder Gangers and Goodsprings comes out into the open at the saloon."}, {"time": "46:30", "seconds": 2790, "title": "特鲁迪交代林戈和火药帮的来历", "tags": ["特鲁迪", "林戈", "乔·科布"], "note": "了解镇民顾虑；49:18 她谈到自己对维克托的看法。", "enTitle": "Trudy explains Ringo and the Powder Gangers", "enNote": "Trudy explains the townspeople's concerns. At 49:18 she shares what she thinks of Victor."}], "enLabel": "Opening and Goodsprings"}, {"label": "普里姆、火药帮与尼普顿", "entries": [{"time": "57:01", "seconds": 3421, "title": "抵达普里姆，遇到 NCR 封锁", "tags": ["海斯中尉", "NCR"], "note": "卫兵阻止通行；58:23 海斯中尉自我介绍。", "enTitle": "Arriving at the NCR blockade outside Primm", "enNote": "A guard stops the Courier. Lieutenant Hayes introduces himself at 58:23."}, {"time": "1:02:48", "seconds": 3768, "title": "约翰逊·纳什查信使的差事", "tags": ["约翰逊·纳什", "本尼"], "note": "纳什交代信使委托；1:05:32 指向被俘副警长手里的线索。", "enTitle": "Johnson Nash checks the Courier's job", "enNote": "Nash describes the delivery contract. At 1:05:32 he points to a lead held by the captured deputy."}, {"time": "1:06:22", "seconds": 3982, "title": "普里姆·斯利姆介绍维姬与万斯", "tags": ["普里姆·斯利姆"], "note": "赌场的机器人讲解员介绍这对亡命鸳鸯。", "enTitle": "Primm Slim tells the story of Vikki and Vance", "enNote": "The casino's robot guide introduces its outlaw namesakes."}, {"time": "1:10:51", "seconds": 4251, "title": "与普里姆的逃犯交火", "tags": ["火药帮", "副警长比格尔"], "note": "进入营救副警长的战斗段落。", "enTitle": "Fighting the escaped convicts in Primm", "enNote": "The combat sequence on the way to rescue Deputy Beagle."}, {"time": "1:12:33", "seconds": 4353, "title": "找到被绑的副警长比格尔", "tags": ["副警长比格尔"], "note": "比格尔开口请求营救；随后交代袭击信使一行人的线索。", "enTitle": "Finding Deputy Beagle tied up", "enNote": "Beagle asks to be rescued and later offers a lead on the group that attacked the Courier."}, {"time": "1:13:58", "seconds": 4438, "title": "比格尔脱困，讨论新警长", "tags": ["副警长比格尔", "迈耶斯", "NCR"], "note": "1:14:32 起谈到前警长迈耶斯和 NCR 两种人选。", "enTitle": "Beagle is free, and Primm needs a sheriff", "enNote": "From 1:14:32 he discusses the former sheriff Meyers and the NCR as possible options."}, {"time": "1:17:27", "seconds": 4647, "title": "到惩教所问迈耶斯愿不愿当警长", "tags": ["迈耶斯", "火药帮"], "note": "他提出需要 NCR 特赦，并要求按自己的规矩行事。", "enTitle": "Asking Meyers to become sheriff", "enNote": "At the correctional facility, Meyers says he needs an NCR pardon and wants to do the job his own way."}, {"time": "1:19:34", "seconds": 4774, "title": "见火药帮头目埃迪", "tags": ["埃迪", "火药帮"], "note": "与监狱里的火药帮首领对话。", "enTitle": "Meeting Eddie, leader of the Powder Gangers", "enNote": "The Courier speaks with the gang leader inside the prison."}, {"time": "1:22:15", "seconds": 4935, "title": "NCR 下令攻打惩教所", "tags": ["埃迪", "火药帮", "NCR"], "note": "军方把埃迪列为目标；1:29:31 士兵确认他已经死了。", "enTitle": "The NCR moves to retake the correctional facility", "enNote": "The briefing names Eddie as the target. A soldier confirms his death at 1:29:31."}, {"time": "1:36:41", "seconds": 5801, "title": "抵达莫哈维前哨站", "tags": ["奈特少校", "杰克逊游骑兵", "NCR"], "note": "了解商队被堵的处境；1:38:44 奈特自我介绍。", "enTitle": "Arriving at the Mojave Outpost", "enNote": "Find out why caravans are held up. Major Knight introduces himself at 1:38:44."}, {"time": "1:41:07", "seconds": 6067, "title": "杰克逊委托清理公路", "tags": ["杰克逊游骑兵"], "note": "让信使清出北面的道路，好让商队通行。", "enTitle": "Ranger Jackson asks for help clearing the road", "enNote": "Jackson needs the northern route cleared so caravans can move again."}, {"time": "1:42:15", "seconds": 6135, "title": "与林戈和解并学商队牌", "tags": ["林戈"], "note": "为之前拔枪致歉，并讲解商队牌玩法。", "enTitle": "Making peace with Ringo and learning Caravan", "enNote": "Ringo apologizes for drawing his gun and introduces the card game."}, {"time": "1:44:37", "seconds": 6277, "title": "林戈求援，清泉镇筹备防御", "tags": ["林戈", "桑妮·斯迈尔斯", "特鲁迪", "切特", "老皮特"], "note": "桑妮分析火药帮威胁；随后找镇民帮忙、谈补给和炸药。", "enTitle": "Ringo asks for help and Goodsprings prepares to fight", "enNote": "Sunny assesses the threat. The Courier then approaches townspeople for support, supplies, and dynamite."}, {"time": "1:51:52", "seconds": 6712, "title": "保卫清泉镇，与科布一伙交火", "tags": ["乔·科布", "林戈", "火药帮"], "note": "战斗段落；1:52:33 林戈感谢信使。", "enTitle": "Defending Goodsprings against Cobb's gang", "enNote": "The fight with the Powder Gangers. Ringo thanks the Courier at 1:52:33."}, {"time": "1:57:39", "seconds": 7059, "title": "普里姆划归 NCR，麦吉接任警长", "tags": ["海斯中尉", "麦吉中士", "NCR"], "note": "确认警长与代理人安排。", "enTitle": "Primm accepts NCR rule and Sergeant McGee", "enNote": "Hayes confirms who will take over as sheriff and deputies."}, {"time": "1:58:54", "seconds": 7134, "title": "尼普顿门口碰到彩票赢家", "tags": ["奥利弗·斯旺尼克", "火药帮"], "note": "幸存者兴奋地宣称自己抽中了唯一能全身而退的签。", "enTitle": "Meeting the lottery winner outside Nipton", "enNote": "The survivor celebrates drawing the one ticket that let him walk away unharmed."}, {"time": "2:01:05", "seconds": 7265, "title": "沃尔普斯让信使见证尼普顿惨案", "tags": ["沃尔普斯", "凯撒军团"], "note": "军团使者解释抽签、处决和对镇子的指控。", "enTitle": "Vulpes makes the Courier witness what happened in Nipton", "enNote": "The Legion envoy explains the lottery, the executions, and his case against the town."}, {"time": "2:04:36", "seconds": 7476, "title": "沃尔普斯预告军团总指挥东来", "tags": ["沃尔普斯", "拉尼厄斯"], "note": "对话提到犹他战事落幕与军团后续攻势。", "enTitle": "Vulpes warns that the Legion's commander is coming", "enNote": "He mentions the campaign in Utah and the Legion's coming offensive."}], "enLabel": "Primm, the Powder Gangers, and Nipton"}, {"label": "诺瓦克、REPCONN 与太阳神一号", "entries": [{"time": "2:16:35", "seconds": 8195, "title": "在诺瓦克汽车旅馆见珍妮·梅", "tags": ["珍妮·梅", "曼尼·巴尔加斯", "本尼"], "note": "旅馆老板讲起 REPCONN 与本尼一行；2:18:16 提到白班狙击手曼尼。", "enTitle": "Meeting Jeannie May at the Novac motel", "enNote": "The motel owner talks about REPCONN and Benny's group. At 2:18:16 she mentions the daytime sniper, Manny."}, {"time": "2:24:49", "seconds": 8689, "title": "克里夫的恐龙礼品店", "tags": ["克里夫·布里斯科"], "note": "逛恐龙内部的礼品店，听他介绍纪念品。", "enTitle": "Cliff's dinosaur gift shop", "enNote": "Cliff introduces the souvenirs sold inside the giant dinosaur."}, {"time": "2:26:02", "seconds": 8762, "title": "曼尼提出用清理尸鬼换本尼线索", "tags": ["曼尼·巴尔加斯", "本尼"], "note": "恐龙岗哨交谈；2:29:04 明确 REPCONN 的委托。", "enTitle": "Manny offers a lead on Benny in exchange for clearing ghouls", "enNote": "Meet him at the dinosaur lookout. He spells out the REPCONN job by 2:29:04."}, {"time": "2:30:32", "seconds": 9032, "title": "前往 REPCONN，穿过狂暴尸鬼区域", "tags": ["光明追随者"], "note": "从首次可定位的战斗声音起跳。", "enTitle": "Heading to REPCONN through feral ghoul territory", "enNote": "Starts at a captioned combat sound."}, {"time": "2:36:16", "seconds": 9376, "title": "尸鬼从对讲机放行", "tags": ["杰森·布莱特", "光明追随者"], "note": "进入设施楼上；2:39:48 杰森自称“大旅程”的先知。", "enTitle": "A ghoul lets the Courier in over the intercom", "enNote": "Enter the upstairs rooms. At 2:39:48 Jason names himself as the prophet of the Great Journey."}, {"time": "2:43:23", "seconds": 9803, "title": "夜行者戴维森与“鹿角”", "tags": ["戴维森", "鹿角"], "note": "戴维森让信使调查隐身小子的货物，并交出门钥匙。", "enTitle": "Davison the nightkin and Antler", "enNote": "Davison wants the Courier to investigate a shipment of Stealth Boys and hands over a key."}, {"time": "2:45:45", "seconds": 9945, "title": "遇见被困的哈兰德", "tags": ["哈兰德", "戴维森"], "note": "哈兰德说明自己设了防御位置；2:46:19 自报姓名。", "enTitle": "Finding Harland holed up in the basement", "enNote": "The ghoul describes his defensive position and gives his name at 2:46:19."}, {"time": "2:54:46", "seconds": 10486, "title": "拿货单说服戴维森撤离", "tags": ["戴维森", "鹿角"], "note": "以转运记录说明隐身小子已经不在这里。", "enTitle": "Showing Davison the shipping records", "enNote": "The records show that the Stealth Boys were shipped out."}, {"time": "2:58:29", "seconds": 10709, "title": "杰森在发射台前告别", "tags": ["杰森·布莱特", "克里斯·哈弗瑟姆"], "note": "说明大旅程和辐射的危险，交代克里斯的处境。", "enTitle": "Jason's farewell before heading to the launchpad", "enNote": "He talks about the Great Journey, its radiation, and what that means for Chris."}, {"time": "3:01:08", "seconds": 10868, "title": "工程师克里斯的身份危机", "tags": ["克里斯·哈弗瑟姆", "杰森·布莱特"], "note": "克里斯说起 34 号避难所经历；3:03:17 意识到自己是人类。", "enTitle": "Chris Haversam confronts his own identity", "enNote": "Chris recounts his past at Vault 34 and realizes at 3:03:17 that he is human."}, {"time": "3:05:02", "seconds": 11102, "title": "列出火箭缺少的两种零件", "tags": ["克里斯·哈弗瑟姆"], "note": "寻找同位素点火剂与推力控制模块。", "enTitle": "Learning what the rockets still need", "enNote": "Two components remain: an isotope igniting agent and thrust control modules."}, {"time": "3:06:57", "seconds": 11217, "title": "吉布森老太太的废品场", "tags": ["吉布森老太太"], "note": "3:09:21 报出推力模块价格。", "enTitle": "Old Lady Gibson's scrapyard", "enNote": "Gibson gives her price for the thrust modules at 3:09:21."}, {"time": "3:09:46", "seconds": 11386, "title": "ED-E 播放惠特利博士录音", "tags": ["ED-E", "惠特利博士"], "note": "录音自报姓名，揭开眼球机器人背后的研究项目。", "enTitle": "ED-E plays Whitley's recording", "enNote": "Whitley introduces himself and reveals part of the eyebot research project."}, {"time": "3:12:10", "seconds": 11530, "title": "交火箭零件，光明追随者准备升空", "tags": ["杰森·布莱特", "克里斯·哈弗瑟姆"], "note": "3:12:47 杰森宣布登船；可从交件处连续看发射段。", "enTitle": "Turning in the rocket parts and preparing to launch", "enNote": "Jason announces the boarding at 3:12:47. Start here to watch the whole launch sequence."}, {"time": "3:15:42", "seconds": 11742, "title": "太阳神一号：NCR 介绍电站", "tags": ["太阳神一号", "NCR"], "note": "门岗谈及供电故障、军团和旧安保系统。", "enTitle": "The NCR explains what's broken at HELIOS One", "enNote": "The guard mentions the plant's poor output, the Legion, and the old security system."}, {"time": "3:18:08", "seconds": 11888, "title": "见 Fantastic，接受电站重启任务", "tags": ["Fantastic", "太阳神一号"], "note": "他解释电站控制权和 NCR 希望的供电分配。", "enTitle": "Meeting Fantastic and taking on the power plant job", "enNote": "Fantastic describes the plant controls and where the NCR wants the power sent."}, {"time": "3:22:38", "seconds": 12158, "title": "深入太阳神一号受控区域", "tags": ["太阳神一号", "Fantastic"], "note": "进入电站探索与恢复供电的游玩段落。", "enTitle": "Exploring the restricted areas of HELIOS One", "enNote": "Gameplay inside the plant on the way to restoring power."}, {"time": "3:27:54", "seconds": 12474, "title": "向 Fantastic 交代处理结果", "tags": ["Fantastic", "太阳神一号"], "note": "任务对话收尾，随后转入搜光镇。", "enTitle": "Reporting back to Fantastic", "enNote": "Wrap up the power plant conversation before moving on to Camp Searchlight."}], "enLabel": "Novac, REPCONN, and HELIOS One"}, {"label": "搜光镇、纳尔逊、博尔德城与黑山", "entries": [{"time": "3:28:52", "seconds": 12532, "title": "搜光镇路口收到辐射警告", "tags": ["阿斯特中士", "NCR"], "note": "阿斯特交代事故；3:30:15 委托回收士兵身份牌。", "enTitle": "Radiation warning outside Camp Searchlight", "enNote": "Astor describes the incident and requests the soldiers' dog tags at 3:30:15."}, {"time": "3:36:43", "seconds": 13003, "title": "洛根在镇里寻找辐射防护物资", "tags": ["洛根"], "note": "与镇内的拾荒者对话。", "enTitle": "Logan is looking for radiation protection", "enNote": "Meet the scavenger in town and learn what he needs."}, {"time": "3:40:05", "seconds": 13205, "title": "见尸鬼化的凯尔·爱德华兹", "tags": ["凯尔·爱德华兹", "阿斯特中士"], "note": "爱德华兹表明自己仍有理智，并拒绝交出身份牌。", "enTitle": "Meeting the ghoulified Kyle Edwards", "enNote": "Edwards is still lucid and refuses to give up his dog tag."}, {"time": "3:44:21", "seconds": 13461, "title": "向 Boxcars 问尼普顿幸存者", "tags": ["Boxcars", "沃尔普斯"], "note": "他从参与者角度重述彩票惨案，并提到被军团带走的人。", "enTitle": "Asking Boxcars about the Nipton survivors", "enNote": "He recounts the lottery from a participant's perspective and mentions the people the Legion took east."}, {"time": "3:54:57", "seconds": 14097, "title": "与洛根一行进入消防站", "tags": ["洛根"], "note": "洛根交出消防站钥匙，接着是搜光镇的交战与搜刮。", "enTitle": "Entering the fire station with Logan", "enNote": "Logan hands over the key. The rest of the segment follows the fight and search in town."}, {"time": "4:03:37", "seconds": 14617, "title": "棉木湾遇到军团岗哨", "tags": ["凯撒军团", "棉木湾"], "note": "军团守卫盘问信使来意。", "enTitle": "Stopped at the Cottonwood Cove checkpoint", "enNote": "A Legion guard asks why the Courier is there."}, {"time": "4:10:25", "seconds": 15025, "title": "纳尔逊外围的 NCR 人质任务", "tags": ["米洛游骑兵", "凯撒军团", "NCR"], "note": "米洛在封锁线上交代被钉在柱上的士兵。", "enTitle": "The NCR hostage situation outside Nelson", "enNote": "Ranger Milo describes the captured soldiers on the poles."}, {"time": "4:19:43", "seconds": 15583, "title": "博尔德城纪念碑与人质僵局", "tags": ["杰索普", "大汗帮", "NCR"], "note": "4:20:50 讲到两名被扣押的士兵；4:21:16 获准接触大汗帮。", "enTitle": "Boulder City memorial and the hostage standoff", "enNote": "NCR troops describe the two captives at 4:20:50. The Courier gets permission to talk to the Khans at 4:21:16."}, {"time": "4:22:33", "seconds": 15753, "title": "杰索普放人，交出本尼的线索", "tags": ["杰索普", "本尼", "大汗帮"], "note": "接着回去和 NCR 协调；4:23:52 军方又收到处置大汗帮的命令。", "enTitle": "Jessup releases the hostages and offers a lead on Benny", "enNote": "The Courier returns to the NCR. New orders about the Khans arrive at 4:23:52."}, {"time": "4:25:20", "seconds": 15920, "title": "路上再次遇见维克托", "tags": ["维克托"], "note": "机器人以熟人的口气再度打招呼。", "enTitle": "Running into Victor again", "enNote": "Victor greets the Courier like an old acquaintance."}, {"time": "4:27:09", "seconds": 16029, "title": "在 188 贸易站认识维罗妮卡", "tags": ["维罗妮卡"], "note": "4:28:36 她公开兄弟会身份，随后谈到以利亚与太阳神一号。", "enTitle": "Meeting Veronica at the 188 Trading Post", "enNote": "She reveals her Brotherhood affiliation at 4:28:36 and talks about Elijah and HELIOS One."}, {"time": "4:33:43", "seconds": 16423, "title": "黑山：尼尔警告塔比莎的广播", "tags": ["尼尔", "塔比莎"], "note": "说明黑山对外来者的敌意，并约好在山上接应。", "enTitle": "Neil warns about Tabitha's Black Mountain broadcast", "enNote": "Neil explains how outsiders are treated and arranges to meet higher up the mountain."}, {"time": "4:42:54", "seconds": 16974, "title": "打断塔比莎的广播", "tags": ["塔比莎", "黑山"], "note": "山顶的广播与交战段。", "enTitle": "Interrupting Tabitha's broadcast", "enNote": "Broadcast dialogue and fighting near the summit."}, {"time": "4:44:21", "seconds": 17061, "title": "尼尔准备引开隐身夜行者", "tags": ["尼尔", "塔比莎"], "note": "尼尔描述守在大门的夜行者，随后继续深入据点。", "enTitle": "Neil prepares to draw away the nightkin", "enNote": "Neil explains how he'll distract the cloaked guards so the Courier can get inside."}, {"time": "4:49:49", "seconds": 17389, "title": "黑山收尾，向尼尔复命", "tags": ["尼尔", "塔比莎"], "note": "尼尔计划留下来引导接到广播而赶来的变种人。", "enTitle": "Reporting back to Neil after Black Mountain", "enNote": "Neil plans to stay and redirect mutants arriving in response to Tabitha's broadcast."}], "enLabel": "Camp Searchlight, Nelson, Boulder City, and Black Mountain"}, {"label": "自由城初探、22 号避难所与麦卡伦营地", "entries": [{"time": "4:53:50", "seconds": 17630, "title": "米奇与拉尔夫的店、赌城通行门槛", "tags": ["米奇与拉尔夫", "自由城"], "note": "4:55:09 门卫要求足够的瓶盖或通行证。", "enTitle": "Mick & Ralph's and the entrance to the Strip", "enNote": "At 4:55:09 the gatekeeper requires sufficient caps or a passport."}, {"time": "4:56:38", "seconds": 17798, "title": "猩红商队：麦克拉弗蒂交付发票", "tags": ["爱丽丝·麦克拉弗蒂", "猩红商队"], "note": "4:57:26 要求把发票送到麦卡伦营地。", "enTitle": "Crimson Caravan: Alice McLafferty's invoice", "enNote": "At 4:57:26 she asks the Courier to deliver the invoice to Camp McCarran."}, {"time": "4:59:47", "seconds": 17987, "title": "维罗妮卡聊裙子与兄弟会的旧事", "tags": ["维罗妮卡", "以利亚"], "note": "随行对话连接到往日的太阳神一号冲突。", "enTitle": "Veronica talks dresses and Brotherhood history", "enNote": "Her companion dialogue leads into the Brotherhood's old conflict at HELIOS One."}, {"time": "5:03:21", "seconds": 18201, "title": "希尔登委托找 22 号避难所研究数据", "tags": ["托马斯·希尔登"], "note": "OSI 研究主管认为那里可能掌握改善农业的技术。", "enTitle": "Hildern wants the Vault 22 research data", "enNote": "The OSI director hopes the Vault holds a way to improve agriculture."}, {"time": "5:06:00", "seconds": 18360, "title": "威廉斯提起失踪的研究员基莉", "tags": ["安吉拉·威廉斯", "基莉", "托马斯·希尔登"], "note": "追问了这次委托，指出先前派去的人音讯全无。", "enTitle": "Williams mentions the missing researcher Keely", "enNote": "She follows up on the assignment and explains that earlier expeditions never came back."}, {"time": "5:08:44", "seconds": 18524, "title": "探索 22 号避难所", "tags": ["22 号避难所", "基莉"], "note": "潜入与战斗为主；从本段的首条字幕进入。", "enTitle": "Exploring Vault 22", "enNote": "The section is mostly exploration and fighting. This jump uses the first available caption in the segment."}, {"time": "5:24:26", "seconds": 19466, "title": "找到基莉，准备处理孢子", "tags": ["基莉"], "note": "5:25:51 她开始布置处理方案。", "enTitle": "Finding Keely and preparing to deal with the spores", "enNote": "Keely starts explaining the plan at 5:25:51."}, {"time": "5:29:01", "seconds": 19741, "title": "基莉要求删除研究资料", "tags": ["基莉", "托马斯·希尔登"], "note": "信使返回麦卡伦后，威廉斯与希尔登分别作出回应。", "enTitle": "Keely asks the Courier to erase the research", "enNote": "Williams and Hildern each respond after the Courier returns to McCarran."}, {"time": "5:31:33", "seconds": 19893, "title": "许上校介绍麦卡伦的军情", "tags": ["许上校", "NCR", "恶徒帮"], "note": "谈到游骑兵失踪、3 号避难所和被俘军团军官。", "enTitle": "Colonel Hsu explains the situation at McCarran", "enNote": "He talks about missing rangers, Vault 3, and a captured Legion officer."}, {"time": "5:36:14", "seconds": 20174, "title": "接触博伊德中尉，准备审讯", "tags": ["博伊德中尉", "赛勒斯", "许上校"], "note": "了解军团俘虏；5:39:19 博伊德交代她设想的做法。", "enTitle": "Lieutenant Boyd and the upcoming interrogation", "enNote": "Learn about the prisoner. Boyd explains her approach at 5:39:19."}, {"time": "5:40:48", "seconds": 20448, "title": "审讯赛勒斯并交差", "tags": ["赛勒斯", "博伊德中尉"], "note": "军团俘虏谈到战争与受俘；5:45:19 博伊德评价审讯结果。", "enTitle": "Questioning Silus and reporting back", "enNote": "The Legion prisoner talks about war and captivity. Boyd evaluates the result at 5:45:19."}, {"time": "5:46:40", "seconds": 20800, "title": "柯蒂斯上尉介绍内鬼调查", "tags": ["柯蒂斯上尉", "博伊德中尉"], "note": "随后找人打听基地里的泄密和夜间活动。", "enTitle": "Captain Curtis introduces the mole investigation", "enNote": "The Courier starts asking about leaks and suspicious nighttime activity."}, {"time": "5:47:56", "seconds": 20876, "title": "认识第一侦察队的斯特林", "tags": ["斯特林", "NCR"], "note": "听这名狙击手回顾在游骑兵和第一侦察队的服役经历。", "enTitle": "Meeting Sterling of First Recon", "enNote": "The sniper recounts his time with the Rangers and First Recon."}, {"time": "5:52:55", "seconds": 21175, "title": "博伊德提到夜间有人进入塔台", "tags": ["博伊德中尉", "柯蒂斯上尉"], "note": "监视塔台；5:54:55 能听见无线电中泄露巡逻计划。", "enTitle": "Boyd mentions a nighttime visitor to the control tower", "enNote": "Watch the tower. At 5:54:55 a radio transmission gives away a patrol route."}], "enLabel": "Freeside, Vault 22, and Camp McCarran"}, {"label": "内利斯基地与维罗妮卡支线", "entries": [{"time": "5:59:27", "seconds": 21567, "title": "闯过轰炸区，进入内利斯基地", "tags": ["蕾奎尔", "珀尔", "爆破帮"], "note": "门口守卫等蕾奎尔到场；珀尔给了信使接触族人的机会。", "enTitle": "Through the bombardment and into Nellis", "enNote": "The gate guards are waiting for Raquel. Pearl gives the Courier a chance to help the Boomers."}, {"time": "6:01:54", "seconds": 21714, "title": "蕾奎尔说明发电机房的巨蚁", "tags": ["蕾奎尔", "洛亚尔"], "note": "接清理发电机房任务；6:18:24 回报结果。", "enTitle": "Raquel describes the giant ants in the generator room", "enNote": "Take the job clearing the room. Report back at 6:18:24."}, {"time": "6:03:11", "seconds": 21791, "title": "医务室里帮阿盖尔照看伤员", "tags": ["阿盖尔", "爆破帮"], "note": "医生解释医务室的处境，可以帮忙诊治。", "enTitle": "Helping Argyll with the patients", "enNote": "The doctor explains the situation in the medical station."}, {"time": "6:04:53", "seconds": 21893, "title": "皮特讲壁画：爆破帮的过去", "tags": ["皮特", "珀尔", "洛亚尔"], "note": "从离开避难所、建设基地，讲到找回战前轰炸机的愿望。", "enTitle": "Pete's mural tour and the history of the Boomers", "enNote": "Hear about their Vault, how they built up Nellis, and their dream of recovering a bomber."}, {"time": "6:13:02", "seconds": 22382, "title": "杰克谈电子工作和远处的女孩", "tags": ["杰克〔爆破帮〕", "珍妮特"], "note": "6:14:29 提到用观察镜看见珍妮特。", "enTitle": "Jack talks electronics and the girl in the distance", "enNote": "At 6:14:29 he explains how he spotted Janet through binoculars."}, {"time": "6:19:08", "seconds": 22748, "title": "珀尔认可贡献，引出打捞计划", "tags": ["珀尔", "洛亚尔"], "note": "取得信任后可以打听爆破帮最大的愿望。", "enTitle": "Pearl recognizes the Courier's help", "enNote": "With the Boomers' trust earned, the Courier can ask about their biggest dream."}, {"time": "6:20:53", "seconds": 22853, "title": "替杰克安排珍妮特进入内利斯", "tags": ["杰克〔爆破帮〕", "珍妮特", "爱丽丝·麦克拉弗蒂"], "note": "协调通行；6:23:44 处理她与猩红商队的合同。", "enTitle": "Helping Jack get Janet into Nellis", "enNote": "Arrange safe passage and discuss her Crimson Caravan contract at 6:23:44."}, {"time": "6:25:13", "seconds": 23113, "title": "杰克与珍妮特重聚", "tags": ["杰克〔爆破帮〕", "珍妮特"], "note": "两人分别向信使道谢。", "enTitle": "Jack and Janet reunite", "enNote": "Both thank the Courier for bringing them together."}, {"time": "6:26:16", "seconds": 23176, "title": "洛亚尔交代米德湖 B-29 打捞", "tags": ["洛亚尔", "爆破帮"], "note": "6:27:16 说明浮筒的用法，接着前往湖中残骸。", "enTitle": "Loyal explains how to recover the Lake Mead B-29", "enNote": "At 6:27:16 he explains the ballast. The Courier then heads to the submerged plane."}, {"time": "6:31:28", "seconds": 23488, "title": "打捞任务复命", "tags": ["洛亚尔", "杰克〔爆破帮〕"], "note": "谈到把轰炸机重新组装起来。", "enTitle": "Reporting back about the bomber", "enNote": "Talk turns to rebuilding the aircraft."}, {"time": "6:33:41", "seconds": 23621, "title": "维罗妮卡带路进入隐秘山谷地堡", "tags": ["维罗妮卡", "拉莫斯", "麦克纳马拉"], "note": "拉莫斯认出她并开门；稍后说明封锁制度。", "enTitle": "Veronica gets the Courier into the Hidden Valley bunker", "enNote": "Ramos recognizes her and opens the door. The lockdown is discussed shortly afterward."}, {"time": "6:38:30", "seconds": 23910, "title": "维罗妮卡质疑兄弟会闭门自保", "tags": ["维罗妮卡", "麦克纳马拉"], "note": "围绕兄弟会的未来、技术和招募政策展开争论。", "enTitle": "Veronica challenges the Brotherhood's isolation", "enNote": "The debate turns to its future, its technology, and who is allowed to join."}, {"time": "6:42:33", "seconds": 24153, "title": "列出三条可寻找的技术线索", "tags": ["维罗妮卡"], "note": "脉冲枪、测距设备与农业技术；6:44:25 附近听到研究录音。", "enTitle": "Three leads for old technology", "enNote": "A pulse gun, a rangefinder, and agricultural research. A recording plays near 6:44:25."}, {"time": "6:48:44", "seconds": 24524, "title": "为维罗妮卡寻找旧技术", "tags": ["维罗妮卡"], "note": "这一段以探索和战斗为主；从可定位的战斗字幕进入。", "enTitle": "Searching for old technology for Veronica", "enNote": "Gameplay and combat. This jump uses a captioned sound as the entry point."}, {"time": "7:03:51", "seconds": 25431, "title": "维罗妮卡带回技术，再劝长老改革", "tags": ["维罗妮卡", "麦克纳马拉"], "note": "长老回应体现其保守立场。", "enTitle": "Veronica brings back the technology and makes her case again", "enNote": "The Elder responds to her proposal for reform."}, {"time": "7:05:34", "seconds": 25534, "title": "维罗妮卡考虑离开与去留", "tags": ["维罗妮卡", "天启追随者"], "note": "她提到投奔追随者；7:06:55 有兄弟会成员当面阻挠。", "enTitle": "Veronica weighs leaving the Brotherhood", "enNote": "She considers the Followers of the Apocalypse. Some Brotherhood members confront her at 7:06:55."}], "enLabel": "Nellis Air Force Base and Veronica's quest"}, {"label": "兄弟会解封、19 号避难所与大汗帮", "entries": [{"time": "7:08:44", "seconds": 25724, "title": "高尔夫营地：整顿散漫小队", "tags": ["麦克雷迪军士长", "麦格斯", "NCR"], "note": "军士长交代麻烦；7:11:03 麦格斯建议训练枪法和投掷。", "enTitle": "Camp Golf: getting the Misfits into shape", "enNote": "The sergeant explains the trouble. At 7:11:03 Mags suggests working on marksmanship and grenade skills."}, {"time": "7:12:28", "seconds": 25948, "title": "杂牌小队训练与考核", "tags": ["麦格斯", "拉兹", "奥汉拉汉"], "note": "从靶场口令跳转；7:13:10 提到还需完成手雷考核。", "enTitle": "Misfits training and inspections", "enNote": "Start at the firing range. At 7:13:10 the squad still has a grenade inspection to pass."}, {"time": "7:14:55", "seconds": 26095, "title": "麦克纳马拉派信使找失踪巡逻队", "tags": ["麦克纳马拉", "钢铁兄弟会"], "note": "允许外来者调查小队的下落。", "enTitle": "McNamara asks for help finding the missing patrols", "enNote": "The Elder authorizes the outsider to look into what happened to his teams."}, {"time": "7:16:36", "seconds": 26196, "title": "哈丁质疑长老与封锁", "tags": ["哈丁", "麦克纳马拉"], "note": "讨论是否换掉长老；提及前任长老以利亚。", "enTitle": "Hardin questions the Elder and the lockdown", "enNote": "They discuss replacing the Elder and bring up Elijah's time in charge."}, {"time": "7:24:07", "seconds": 26647, "title": "REPCONN 总部导览及巡逻队寻踪", "tags": ["REPCONN 总部", "钢铁兄弟会"], "note": "战前企业导览混在探索途中；7:29:48 与 7:33:50 可听到安保识别。", "enTitle": "Touring REPCONN headquarters while tracking the patrols", "enNote": "The facility tour plays during exploration. Security identification checks can be heard at 7:29:48 and 7:33:50."}, {"time": "7:27:43", "seconds": 26863, "title": "兄弟会提出接收 ED-E", "tags": ["ED-E", "钢铁兄弟会"], "note": "对话指出机器人可能掌握有价值的数据。", "enTitle": "The Brotherhood asks to examine ED-E", "enNote": "They believe the robot could carry valuable data."}, {"time": "7:36:07", "seconds": 27367, "title": "交巡逻队线索，再找三名斥候", "tags": ["麦克纳马拉", "钢铁兄弟会"], "note": "把找到的情报交回地堡后，接手下一轮调查。", "enTitle": "Handing in the patrol findings and looking for three scouts", "enNote": "The Elder sends the Courier out again after receiving the patrol information."}, {"time": "7:39:20", "seconds": 27560, "title": "收集三处斥候观察报告", "tags": ["麦克纳马拉", "钢铁兄弟会"], "note": "另两份报告可从 7:40:31 和 7:41:49 附近找起。", "enTitle": "Collecting the scouts' reports", "enNote": "The other reports can be found near 7:40:31 and 7:41:49."}, {"time": "7:42:41", "seconds": 27761, "title": "接地堡空气过滤系统修复任务", "tags": ["麦克纳马拉", "洛伦佐", "钢铁兄弟会"], "note": "着手寻找修理用的零件。", "enTitle": "Taking the bunker air filtration repair job", "enNote": "McNamara asks the Courier to find replacement components."}, {"time": "7:46:05", "seconds": 27965, "title": "外出搜寻过滤系统零件", "tags": ["钢铁兄弟会"], "note": "这是搜寻过程中的战斗与跑图跳点。", "enTitle": "Going out to find filtration components", "enNote": "A combat and exploration jump into the search."}, {"time": "7:55:26", "seconds": 28526, "title": "交维修零件，长老重新评估封锁", "tags": ["洛伦佐", "麦克纳马拉"], "note": "7:56:13 长老总结斥候报告；8:03:59 地堡居民确认封锁解除。", "enTitle": "Turning in the parts and revisiting the lockdown", "enNote": "At 7:56:13 the Elder assesses the reports. At 8:03:59 a resident confirms the lockdown is over."}, {"time": "7:57:53", "seconds": 28673, "title": "长老提出下一项入会差事", "tags": ["麦克纳马拉", "钢铁兄弟会"], "note": "提到黑山变种人和旧世代技术。", "enTitle": "The Elder sets another task for joining the Brotherhood", "enNote": "The assignment involves Black Mountain's mutants and Old World technology."}, {"time": "8:08:57", "seconds": 29337, "title": "交还地堡里关于失踪资料的调查", "tags": ["伊布森", "哈丁", "钢铁兄弟会"], "note": "对话提到哈丁原本要追究责任。", "enTitle": "Reporting the findings on the missing data", "enNote": "The conversation mentions the inquiry Hardin was about to start."}, {"time": "8:11:57", "seconds": 29517, "title": "19 号避难所：逃犯内部起分歧", "tags": ["菲利普·莱姆", "塞缪尔·库克", "火药帮"], "note": "莱姆说有人想投降而库克反对；8:13:49 转到地下硫磺洞。", "enTitle": "Vault 19: the escaped convicts are divided", "enNote": "Lem says some want to surrender, while Cook refuses. The sulfur caves come up at 8:13:49."}, {"time": "8:22:41", "seconds": 30161, "title": "封住硫磺洞，讨论逃犯去向", "tags": ["菲利普·莱姆", "火药帮", "大汗帮"], "note": "库克失去筹码，信使安排后续去向。", "enTitle": "Sealing the sulfur caves and deciding where the convicts go", "enNote": "Cook loses his leverage and the Courier helps arrange what happens next."}, {"time": "8:23:24", "seconds": 30204, "title": "在红岩峡谷接触大汗帮", "tags": ["帕帕·汗", "雷吉斯", "大汗帮"], "note": "军械库获准交易；长屋中谈到与 NCR 的旧仇。", "enTitle": "Meeting the Great Khans at Red Rock Canyon", "enNote": "The armory opens to the Courier. In the longhouse, the Khans recall their grievances against the NCR."}, {"time": "8:28:48", "seconds": 30528, "title": "雷吉斯与军团使者卡尔", "tags": ["雷吉斯", "卡尔", "帕帕·汗"], "note": "卡尔 8:29:25 自报姓名，辩护军团与大汗帮的同盟。", "enTitle": "Regis and Karl, the Legion envoy", "enNote": "Karl introduces himself at 8:29:25 and defends the alliance with the Legion."}], "enLabel": "Brotherhood lockdown, Vault 19, and the Great Khans"}, {"label": "赌城大道、本尼、好好先生与自由城停火", "entries": [{"time": "8:31:08", "seconds": 30668, "title": "进入赌城大道，收到豪斯的邀请", "tags": ["维克托", "豪斯先生"], "note": "先听到邀请，随后进托普斯赌场追本尼。", "enTitle": "Entering the Strip and receiving House's invitation", "enNote": "The invitation comes first. The Courier then goes to The Tops to track down Benny."}, {"time": "8:32:10", "seconds": 30730, "title": "托普斯赌场门口见斯旺克", "tags": ["斯旺克", "本尼"], "note": "交武器、打听赌场和主席帮，着手拿出本尼背叛的证据。", "enTitle": "Meeting Swank at The Tops", "enNote": "Check weapons, ask about the casino and the Chairmen, and start presenting evidence about Benny."}, {"time": "8:37:00", "seconds": 31020, "title": "斯旺克同意帮忙布置会面", "tags": ["斯旺克", "本尼", "豪斯先生"], "note": "约本尼到套房，斯旺克答应约束其他帮众。", "enTitle": "Swank agrees to arrange the meeting", "enNote": "The plan is to get Benny to his suite while Swank keeps the other Chairmen out of it."}, {"time": "8:39:23", "seconds": 31163, "title": "在托普斯套房与本尼摊牌", "tags": ["本尼", "斯旺克"], "note": "本尼认出信使，并提出合作；随后进入交火段。", "enTitle": "Confronting Benny in his suite", "enNote": "Benny recognizes the Courier and proposes a partnership. Fighting follows."}, {"time": "8:41:12", "seconds": 31272, "title": "初见好好先生", "tags": ["好好先生", "本尼"], "note": "机器人介绍自己的功能和本尼的秘密工作室。", "enTitle": "Meeting Yes Man", "enNote": "The robot introduces himself and describes Benny's hidden workshop."}, {"time": "8:42:30", "seconds": 31350, "title": "好好先生解释铂金芯片与夺权计划", "tags": ["好好先生", "本尼", "豪斯先生"], "note": "提到幸运 38、堡垒山地下设施和本尼的网络计划。", "enTitle": "Yes Man explains the Platinum Chip and Benny's plan", "enNote": "Learn about the Lucky 38, the underground facility at Fortification Hill, and Benny's network takeover plan."}, {"time": "8:46:12", "seconds": 31572, "title": "好好先生详解独立路线的构想", "tags": ["好好先生", "豪斯先生"], "note": "说明芯片、保安机器人及拉拢或绕过各势力的思路。", "enTitle": "Yes Man outlines the independent Vegas route", "enNote": "He discusses the Chip, the Securitrons, and how other factions might fit into the plan."}, {"time": "8:49:08", "seconds": 31748, "title": "收到军团赦免与克罗克大使的邀请", "tags": ["凯撒", "克罗克大使"], "note": "军团信使送来印记；8:49:49 转到 NCR 使者。", "enTitle": "A Legion pardon and an invitation from Ambassador Crocker", "enNote": "The Legion messenger delivers the Mark of Caesar. An NCR messenger arrives at 8:49:49."}, {"time": "8:51:28", "seconds": 31888, "title": "见克罗克大使，了解 NCR 与豪斯的条约", "tags": ["克罗克大使", "豪斯先生", "NCR"], "note": "大使说明局势与条约，并询问爆破帮能否协助 NCR。", "enTitle": "Crocker explains the NCR treaty with House", "enNote": "The ambassador lays out the political situation and asks about securing Boomer support."}, {"time": "8:59:12", "seconds": 32352, "title": "克罗克委托调停自由城冲突", "tags": ["克罗克大使", "佩瑟", "国王"], "note": "大使解释 NCR 平民遭袭和国王帮的关系。", "enTitle": "Crocker asks the Courier to resolve the Freeside violence", "enNote": "He explains the attacks on NCR civilians and why the Kings are involved."}, {"time": "9:01:18", "seconds": 32478, "title": "经佩瑟引荐见国王与雷克斯", "tags": ["佩瑟", "国王", "雷克斯"], "note": "9:02:09 国王自我介绍，并谈到机械犬雷克斯。", "enTitle": "Past Pacer to meet the King and Rex", "enNote": "The King introduces himself and mentions his cyberdog at 9:02:09."}, {"time": "9:04:20", "seconds": 32660, "title": "跟踪奥里斯，查护送骗局", "tags": ["奥里斯", "国王"], "note": "跟着所谓保镖观察他的表演，再向国王报告。", "enTitle": "Following Orris and investigating his protection racket", "enNote": "Watch the bodyguard work, then return to the King with what happened."}, {"time": "9:09:29", "seconds": 32969, "title": "向遇袭居民问经过", "tags": ["国王", "佩瑟"], "note": "打听打人者的穿着，沿线索去找天启追随者。", "enTitle": "Interviewing the injured Freeside residents", "enNote": "Ask how their attackers were dressed and follow the lead to the Followers."}, {"time": "9:11:19", "seconds": 33079, "title": "朱莉·法卡斯指向 NCR 救济点", "tags": ["朱莉·法卡斯", "伊丽莎白·基兰", "天启追随者"], "note": "接着在 9:13:23 附近找基兰核对双方的说法。", "enTitle": "Julie Farkas points to the NCR relief station", "enNote": "Go to Elizabeth Kieran to check the story around 9:13:23."}, {"time": "9:15:33", "seconds": 33333, "title": "阻止车站枪战，促成自由城停火", "tags": ["国王", "佩瑟", "伊丽莎白·基兰"], "note": "国王授权调停，信使传达愿意合作的消息。", "enTitle": "Stopping the station shootout and securing a truce", "enNote": "The King authorizes the Courier to intervene and offer cooperation."}, {"time": "9:17:27", "seconds": 33447, "title": "领取国王承诺的人情", "tags": ["国王", "克罗克大使"], "note": "9:18:26 回报大使，9:18:58 收到摩尔上校的会面请求。", "enTitle": "The King owes the Courier a favor", "enNote": "Report to Crocker at 9:18:26. Colonel Moore's invitation comes at 9:18:58."}], "enLabel": "The Strip, Benny, Yes Man, and the Freeside truce"}, {"label": "大汗帮抉择、凯撒的堡垒与 Gomorrah 阴谋", "entries": [{"time": "9:20:23", "seconds": 33623, "title": "胡佛大坝见摩尔上校", "tags": ["卡珊德拉·摩尔", "NCR", "大汗帮"], "note": "摩尔把大汗帮列为决战前要处理的势力。", "enTitle": "Meeting Colonel Moore at Hoover Dam", "enNote": "Moore identifies the Great Khans as a faction to deal with ahead of the battle."}, {"time": "9:24:17", "seconds": 33857, "title": "劝帕帕·汗重新考虑军团同盟", "tags": ["帕帕·汗", "雷吉斯", "卡尔"], "note": "争取有影响力的成员，找出卡尔真实看法的证据。", "enTitle": "Pressing Papa Khan to reconsider the Legion alliance", "enNote": "Win over influential Khans and uncover what Karl really thinks of the tribe."}, {"time": "9:35:33", "seconds": 34533, "title": "争取梅丽莎反对同盟", "tags": ["梅丽莎", "大汗帮"], "note": "揭穿军团许诺的问题，说服梅丽莎表态。", "enTitle": "Winning Melissa over", "enNote": "Expose the problem with the Legion's promises and persuade Melissa to oppose the alliance."}, {"time": "9:36:23", "seconds": 34583, "title": "与杰克和黛安谈同盟", "tags": ["杰克〔大汗帮〕", "黛安", "帕帕·汗"], "note": "两人说明制药与生意，也谈部族政治。", "enTitle": "Discussing the alliance with Jack and Diane", "enNote": "The pair talks about making chems, business, and tribal politics."}, {"time": "9:38:08", "seconds": 34688, "title": "卢库鲁斯护送信使过河", "tags": ["卢库鲁斯", "凯撒"], "note": "从棉木湾乘船前往堡垒，入营时交出物品。", "enTitle": "Lucullus escorts the Courier across the river", "enNote": "Travel by boat from Cottonwood Cove to the Fort, where the guards take the Courier's belongings."}, {"time": "9:40:41", "seconds": 34841, "title": "凯撒接见信使并下令查地下设施", "tags": ["凯撒", "豪斯先生"], "note": "9:42:34 起说明地堡与铂金芯片；只想看凯撒对话可从这里进。", "enTitle": "Caesar grants an audience and orders a bunker investigation", "enNote": "The explanation of the bunker and the Platinum Chip begins around 9:42:34."}, {"time": "9:43:59", "seconds": 35039, "title": "把军团的真实态度告诉雷吉斯", "tags": ["雷吉斯", "卡尔", "帕帕·汗"], "note": "雷吉斯同意反对结盟，接着在长屋质问卡尔。", "enTitle": "Showing Regis what the Legion really thinks", "enNote": "Regis agrees to oppose the alliance. Karl is challenged in the longhouse."}, {"time": "9:45:39", "seconds": 35139, "title": "帕帕·汗决定带部族另寻出路", "tags": ["帕帕·汗", "雷吉斯", "大汗帮"], "note": "9:46:01 宣布军团发动攻势时离开；后面有几次回访。", "enTitle": "Papa Khan decides to lead the tribe elsewhere", "enNote": "At 9:46:01 he says they'll depart once Caesar makes his move. The Courier returns a few times afterward."}, {"time": "9:49:23", "seconds": 35363, "title": "摩尔交办奥默塔家族调查", "tags": ["卡珊德拉·摩尔", "奥默塔家族"], "note": "秘密会面可能关系到军团在赌城大道的行动。", "enTitle": "Moore asks the Courier to investigate the Omertas", "enNote": "Their secret meetings may tie into the Legion's plans for the Strip."}, {"time": "9:51:13", "seconds": 35473, "title": "进入 Gomorrah，打听卡奇诺", "tags": ["卡奇诺", "奥默塔家族"], "note": "柜台线索指向家族基层头目；9:53:42 当面对质。", "enTitle": "Entering Gomorrah and asking about Cachino", "enNote": "A tip from the front desk leads to the family lieutenant. Confront him at 9:53:42."}, {"time": "9:56:13", "seconds": 35773, "title": "用日记换卡奇诺的情报", "tags": ["卡奇诺", "大萨尔", "尼禄", "特罗伊克", "克兰登"], "note": "卡奇诺交代两位老板以及被安排在赌场里做事的人。", "enTitle": "Trading the journal for Cachino's information", "enNote": "Cachino identifies the bosses and the people working on their plans."}, {"time": "9:57:47", "seconds": 35867, "title": "特罗伊克说起自己被套牢的经过", "tags": ["特罗伊克", "奥默塔家族"], "note": "10:00:34 说明地下室武器藏在哪里。", "enTitle": "Troike explains how he was trapped into working for them", "enNote": "At 10:00:34 he reveals where the weapons are stored in the basement."}, {"time": "10:02:11", "seconds": 36131, "title": "军火被毁，卡奇诺提出对付两名老板", "tags": ["卡奇诺", "特罗伊克", "大萨尔", "尼禄"], "note": "特罗伊克的下场在对话中交代。", "enTitle": "The weapons are destroyed, and Cachino targets the bosses", "enNote": "The dialogue also reveals what happened to Troike."}, {"time": "10:04:42", "seconds": 36282, "title": "大萨尔与尼禄摊牌，赌场阴谋收尾", "tags": ["卡奇诺", "大萨尔", "尼禄", "凯撒"], "note": "10:05:32 交代军团要求他们如何在赌城制造牵制；10:06:33 卡奇诺善后。", "enTitle": "Big Sal and Nero reveal the plan", "enNote": "At 10:05:32 the bosses explain Caesar's demand for a diversion. Cachino handles the aftermath at 10:06:33."}], "enLabel": "The Khans' decision, Caesar's Fort, and the Gomorrah plot"}, {"label": "幸运 38、总统访问、胡佛大坝与结局", "entries": [{"time": "10:07:12", "seconds": 36432, "title": "向摩尔汇报，接到处置豪斯的命令", "tags": ["卡珊德拉·摩尔", "豪斯先生"], "note": "NCR 担心豪斯会在大坝战役中使用保安机器人。", "enTitle": "Reporting to Moore and getting orders to deal with House", "enNote": "The NCR is concerned that House will deploy Securitrons during the battle."}, {"time": "10:09:14", "seconds": 36554, "title": "维克托让同伴留下，信使进入幸运 38", "tags": ["维克托", "豪斯先生"], "note": "10:09:42 选顶层，随后进入限制区域。", "enTitle": "Victor gets the Courier into the Lucky 38", "enNote": "Companions wait outside. Choose the penthouse at 10:09:42 and head toward the restricted area."}, {"time": "10:11:02", "seconds": 36662, "title": "见到豪斯本人，处置生命维持舱内的豪斯", "tags": ["豪斯先生"], "note": "从他阻止信使接近终端的对白开始；10:12:57 出现讣告广播。", "enTitle": "Reaching House in his life-support chamber", "enNote": "Start as House tries to keep the Courier away from the console. The obituary announcement comes at 10:12:57."}, {"time": "10:13:42", "seconds": 36822, "title": "摩尔确认豪斯失势，转向钢铁兄弟会", "tags": ["卡珊德拉·摩尔", "钢铁兄弟会"], "note": "接到下一步任务，随后信使回地堡交涉。", "enTitle": "Moore confirms House is out of the way and turns to the Brotherhood", "enNote": "The Courier takes the new assignment and returns to the bunker to negotiate."}, {"time": "10:16:45", "seconds": 37005, "title": "麦克纳马拉同意与 NCR 休战", "tags": ["麦克纳马拉", "卡珊德拉·摩尔", "NCR"], "note": "约定协助保护大坝；10:17:43 向摩尔回报。", "enTitle": "McNamara agrees to a truce with the NCR", "enNote": "The Brotherhood agrees to help defend the dam. Report back to Moore at 10:17:43."}, {"time": "10:18:35", "seconds": 37115, "title": "与格兰特游骑兵核对总统安保", "tags": ["格兰特游骑兵", "亚伦·金博尔"], "note": "排查来访地点，了解权限；10:20:16 再次确认准备。", "enTitle": "Reviewing presidential security with Ranger Grant", "enNote": "Check the site and access permissions. The final preparations are discussed again at 10:20:16."}, {"time": "10:25:03", "seconds": 37503, "title": "金博尔总统登台演说", "tags": ["亚伦·金博尔", "格兰特游骑兵", "NCR"], "note": "总统获介绍后发表讲话，回顾 NCR 与沙漠游骑兵往事。", "enTitle": "President Kimball takes the stage", "enNote": "After his introduction, Kimball speaks about the NCR and the Desert Rangers."}, {"time": "10:30:20", "seconds": 37820, "title": "演说尾声与撤离时段", "tags": ["亚伦·金博尔", "格兰特游骑兵"], "note": "接着进入安保收尾；10:32:43 又有人问总统是否安全。", "enTitle": "The end of Kimball's speech and the departure window", "enNote": "Follow the security operation through to its conclusion. Someone asks whether the president is safe at 10:32:43."}, {"time": "10:33:17", "seconds": 37997, "title": "摩尔交代胡佛大坝最后行动", "tags": ["卡珊德拉·摩尔", "李·奥利弗将军", "拉尼厄斯"], "note": "说明大坝攻防、军团指挥官和发电设施。", "enTitle": "Moore gives the final Hoover Dam briefing", "enNote": "She covers the battle, the Legion commander, and the dam's generating facilities."}, {"time": "10:35:33", "seconds": 38133, "title": "胡佛大坝开始交战", "tags": ["NCR", "凯撒军团", "胡佛大坝"], "note": "从战斗对白起跳，随后是大坝内部和外围交火。", "enTitle": "Fighting breaks out at Hoover Dam", "enNote": "Start at a battle callout and follow the fighting inside and outside the dam."}, {"time": "10:44:19", "seconds": 38659, "title": "阿尔法小队加入并向东岸推进", "tags": ["阿尔法小队", "NCR"], "note": "小队来报到；10:46:49 又谈到军团已进入发电厂。", "enTitle": "Alpha Squad joins the push to the east bank", "enNote": "The squad checks in. At 10:46:49 there is word that the Legion entered the power plant."}, {"time": "10:50:00", "seconds": 39000, "title": "直面军团特使拉尼厄斯", "tags": ["拉尼厄斯", "凯撒军团"], "note": "拉尼厄斯认出 NCR 标志，随后进入终战。", "enTitle": "Facing Legate Lanius", "enNote": "Lanius recognizes the NCR insignia. The final fight follows."}, {"time": "10:53:23", "seconds": 39203, "title": "李·奥利弗将军与信使谈胜利", "tags": ["李·奥利弗将军", "NCR"], "note": "NCR 感谢信使守住大坝，并谈到战后局势。", "enTitle": "General Lee Oliver speaks to the Courier after the victory", "enNote": "The NCR thanks the Courier for holding the dam and discusses what happens next."}, {"time": "10:54:47", "seconds": 39287, "title": "NCR 结局旁白开始", "tags": ["信使", "NCR"], "note": "结局幻灯片开场；10:55:20 提到 NCR 对信使的表彰。", "enTitle": "The NCR ending narration begins", "enNote": "The ending slides start. At 10:55:20 the narrator mentions the NCR honoring the Courier."}, {"time": "10:55:35", "seconds": 39335, "title": "结局：黑山、爆破帮、钢铁兄弟会、维罗妮卡", "tags": ["维罗妮卡", "钢铁兄弟会", "爆破帮", "黑山"], "note": "10:56:00 提到兄弟会休战，10:56:23 进入维罗妮卡的后记。", "enTitle": "Ending: Black Mountain, the Boomers, the Brotherhood, and Veronica", "enNote": "The truce is described at 10:56:00. Veronica's epilogue begins at 10:56:23."}, {"time": "10:56:43", "seconds": 39403, "title": "结局：恶徒帮、追随者、大汗帮与国王帮", "tags": ["恶徒帮", "天启追随者", "大汗帮", "国王"], "note": "10:57:26 讲大汗帮撤离红岩峡谷，10:57:50 讲国王帮停火。", "enTitle": "Ending: the Fiends, the Followers, the Great Khans, and the Kings", "enNote": "At 10:57:26 the Khans leave Red Rock Canyon. The Kings' truce comes up at 10:57:50."}, {"time": "10:58:10", "seconds": 39490, "title": "结局：杂牌小队、诺瓦克与火药帮", "tags": ["麦格斯", "光明追随者", "火药帮", "诺瓦克"], "note": "10:58:34 谈到光明追随者返回诺瓦克，10:59:01 讲 19 号避难所逃犯。", "enTitle": "Ending: the Misfits, Novac, and the Powder Gangers", "enNote": "At 10:58:34 the Bright Followers return to Novac. Vault 19's escapees are covered at 10:59:01."}, {"time": "10:59:36", "seconds": 39576, "title": "尾声：信使的旅程暂告结束", "tags": ["信使"], "note": "最后一段旁白。", "enTitle": "Epilogue: the Courier's journey ends for now", "enNote": "The final part of the narration."}], "enLabel": "The Lucky 38, the presidential visit, Hoover Dam, and the ending"}], "aliases": {"本尼": "Benny", "米切尔医生": "Doc Mitchell", "维克托": "Victor", "桑妮·斯迈尔斯": "Sunny Smiles", "夏延": "Cheyenne", "特鲁迪": "Trudy", "老皮特": "Easy Pete", "切特": "Chet", "林戈": "Ringo", "乔·科布": "Joe Cobb", "火药帮": "Powder Gangers", "海斯中尉": "Lieutenant Hayes", "约翰逊·纳什": "Johnson Nash", "副警长比格尔": "Deputy Beagle", "普里姆·斯利姆": "Primm Slim", "迈耶斯": "Meyers", "埃迪": "Eddie", "麦吉中士": "Sergeant McGee", "奈特少校": "Major Knight", "杰克逊游骑兵": "Ranger Jackson", "奥利弗·斯旺尼克": "Oliver Swanick", "沃尔普斯": "Vulpes Inculta", "珍妮·梅": "Jeannie May Crawford", "克里夫·布里斯科": "Cliff Briscoe", "曼尼·巴尔加斯": "Manny Vargas", "杰森·布莱特": "Jason Bright", "光明追随者": "Bright Followers", "戴维森": "Davison", "鹿角": "Antler", "哈兰德": "Harland", "克里斯·哈弗瑟姆": "Chris Haversam", "吉布森老太太": "Old Lady Gibson", "ED-E": "EDE Eyebot", "惠特利博士": "Whitley", "太阳神一号": "HELIOS One", "阿斯特中士": "First Sergeant Astor", "凯尔·爱德华兹": "Kyle Edwards", "洛根": "Logan", "棉木湾": "Cottonwood Cove", "米洛游骑兵": "Ranger Milo", "杰索普": "Jessup", "维罗妮卡": "Veronica Santangelo 维罗尼卡", "塔比莎": "Tabitha", "尼尔": "Neil", "米奇与拉尔夫": "Mick & Ralph", "黑山": "Black Mountain", "自由城": "Freeside", "爱丽丝·麦克拉弗蒂": "Alice McLafferty", "猩红商队": "Crimson Caravan", "托马斯·希尔登": "Thomas Hildern", "安吉拉·威廉斯": "Angela Williams", "基莉": "Keely 凯莉", "22 号避难所": "Vault 22", "许上校": "Colonel Hsu", "博伊德中尉": "Lieutenant Boyd", "赛勒斯": "Silus", "柯蒂斯上尉": "Captain Curtis", "斯特林": "Corporal Sterling", "蕾奎尔": "Raquel", "珀尔": "Pearl", "爆破帮": "Boomers 轰炸帮", "洛亚尔": "Loyal", "阿盖尔": "Argyll", "皮特": "Pete", "杰克〔爆破帮〕": "Jack Boomer", "珍妮特": "Janet", "拉莫斯": "Ramos", "麦克纳马拉": "Elder McNamara", "哈丁": "Hardin", "洛伦佐": "Lorenzo", "伊布森": "Ibsen", "钢铁兄弟会": "Brotherhood of Steel BOS", "麦克雷迪军士长": "Sergeant McCredie", "麦格斯": "Mags", "拉兹": "Razz", "奥汉拉汉": "O’Hanrahan", "19 号避难所": "Vault 19", "菲利普·莱姆": "Philip Lem", "塞缪尔·库克": "Samuel Cooke", "帕帕·汗": "Papa Khan", "大汗帮": "Great Khans", "雷吉斯": "Regis", "卡尔": "Karl", "斯旺克": "Swank", "好好先生": "Yes Man 好人先生", "豪斯先生": "Mr. House 豪斯 Lucky 38", "克罗克大使": "Ambassador Crocker", "佩瑟": "Pacer", "雷克斯": "Rex", "国王": "The King 国王帮", "奥里斯": "Orris", "朱莉·法卡斯": "Julie Farkas", "伊丽莎白·基兰": "Elizabeth Kieran", "天启追随者": "Followers of the Apocalypse", "卡珊德拉·摩尔": "Colonel Cassandra Moore", "梅丽莎": "Melissa", "杰克〔大汗帮〕": "Jack Khan", "黛安": "Diane", "卢库鲁斯": "Cursor Lucullus", "凯撒": "Caesar Kaisar", "凯撒军团": "Caesar's Legion", "奥默塔家族": "Omertas Gomorrah", "卡奇诺": "Cachino", "大萨尔": "Big Sal", "尼禄": "Nero", "特罗伊克": "Troike", "克兰登": "Clanden", "格兰特游骑兵": "Ranger Grant", "亚伦·金博尔": "Aaron Kimball", "胡佛大坝": "Hoover Dam", "李·奥利弗将军": "General Lee Oliver", "拉尼厄斯": "Legate Lanius", "信使": "Courier", "诺瓦克": "Novac", "阿尔法小队": "Alpha Squad", "恶徒帮": "Fiends", "NCR": "New California Republic 新加州共和国", "以利亚": "Elijah", "REPCONN 总部": "REPCONN Headquarters", "序幕": "Intro"}, "englishNames": {"本尼": "Benny", "米切尔医生": "Doc Mitchell", "维克托": "Victor", "桑妮·斯迈尔斯": "Sunny Smiles", "夏延": "Cheyenne", "特鲁迪": "Trudy", "老皮特": "Easy Pete", "切特": "Chet", "林戈": "Ringo", "乔·科布": "Joe Cobb", "火药帮": "Powder Gangers", "海斯中尉": "Lieutenant Hayes", "约翰逊·纳什": "Johnson Nash", "副警长比格尔": "Deputy Beagle", "普里姆·斯利姆": "Primm Slim", "迈耶斯": "Meyers", "埃迪": "Eddie", "麦吉中士": "Sergeant McGee", "奈特少校": "Major Knight", "杰克逊游骑兵": "Ranger Jackson", "奥利弗·斯旺尼克": "Oliver Swanick", "沃尔普斯": "Vulpes Inculta", "珍妮·梅": "Jeannie May Crawford", "克里夫·布里斯科": "Cliff Briscoe", "曼尼·巴尔加斯": "Manny Vargas", "杰森·布莱特": "Jason Bright", "光明追随者": "Bright Followers", "戴维森": "Davison", "鹿角": "Antler", "哈兰德": "Harland", "克里斯·哈弗瑟姆": "Chris Haversam", "吉布森老太太": "Old Lady Gibson", "ED-E": "ED-E", "惠特利博士": "Whitley", "太阳神一号": "HELIOS One", "阿斯特中士": "First Sergeant Astor", "凯尔·爱德华兹": "Kyle Edwards", "洛根": "Logan", "棉木湾": "Cottonwood Cove", "米洛游骑兵": "Ranger Milo", "杰索普": "Jessup", "维罗妮卡": "Veronica Santangelo", "塔比莎": "Tabitha", "尼尔": "Neil", "米奇与拉尔夫": "Mick & Ralph", "黑山": "Black Mountain", "自由城": "Freeside", "爱丽丝·麦克拉弗蒂": "Alice McLafferty", "猩红商队": "Crimson Caravan", "托马斯·希尔登": "Thomas Hildern", "安吉拉·威廉斯": "Angela Williams", "基莉": "Keely", "22 号避难所": "Vault 22", "许上校": "Colonel Hsu", "博伊德中尉": "Lieutenant Boyd", "赛勒斯": "Silus", "柯蒂斯上尉": "Captain Curtis", "斯特林": "Corporal Sterling", "蕾奎尔": "Raquel", "珀尔": "Pearl", "爆破帮": "Boomers", "洛亚尔": "Loyal", "阿盖尔": "Argyll", "皮特": "Pete", "杰克〔爆破帮〕": "Jack (Boomers)", "珍妮特": "Janet", "拉莫斯": "Ramos", "麦克纳马拉": "Elder McNamara", "哈丁": "Hardin", "洛伦佐": "Lorenzo", "伊布森": "Ibsen", "钢铁兄弟会": "Brotherhood of Steel", "麦克雷迪军士长": "Sergeant McCredie", "麦格斯": "Mags", "拉兹": "Razz", "奥汉拉汉": "O’Hanrahan", "19 号避难所": "Vault 19", "菲利普·莱姆": "Philip Lem", "塞缪尔·库克": "Samuel Cooke", "帕帕·汗": "Papa Khan", "大汗帮": "Great Khans", "雷吉斯": "Regis", "卡尔": "Karl", "斯旺克": "Swank", "好好先生": "Yes Man", "豪斯先生": "Mr. House", "克罗克大使": "Ambassador Crocker", "佩瑟": "Pacer", "雷克斯": "Rex", "国王": "The King", "奥里斯": "Orris", "朱莉·法卡斯": "Julie Farkas", "伊丽莎白·基兰": "Elizabeth Kieran", "天启追随者": "Followers of the Apocalypse", "卡珊德拉·摩尔": "Colonel Cassandra Moore", "梅丽莎": "Melissa", "杰克〔大汗帮〕": "Jack (Great Khans)", "黛安": "Diane", "卢库鲁斯": "Cursor Lucullus", "凯撒": "Caesar", "凯撒军团": "Caesar's Legion", "奥默塔家族": "Omertas", "卡奇诺": "Cachino", "大萨尔": "Big Sal", "尼禄": "Nero", "特罗伊克": "Troike", "克兰登": "Clanden", "格兰特游骑兵": "Ranger Grant", "亚伦·金博尔": "Aaron Kimball", "胡佛大坝": "Hoover Dam", "李·奥利弗将军": "General Lee Oliver", "拉尼厄斯": "Legate Lanius", "信使": "Courier", "诺瓦克": "Novac", "阿尔法小队": "Alpha Squad", "恶徒帮": "Fiends", "NCR": "NCR", "以利亚": "Elijah", "REPCONN 总部": "REPCONN Headquarters", "序幕": "Opening", "Fantastic": "Fantastic", "Boxcars": "Boxcars"}}</script>
+<script>
+const {sections, aliases, englishNames} = JSON.parse(document.getElementById('data').textContent);
+const query = document.getElementById('query');
+const results = document.getElementById('results');
+const status = document.getElementById('status');
+const navigation = document.getElementById('sections');
+const story = document.getElementById('story');
+const people = document.getElementById('people');
+const english = 'zh-CN' === 'en';
+const videoId = 'LWyesA1qO-I';
+const video = 'https://youtu.be/' + videoId;
+const hostedPage = location.protocol === 'https:' || location.protocol === 'http:';
+const playerTitle = document.getElementById('playing-title');
+const playerStatus = document.getElementById('playing-status');
+const watchSource = document.getElementById('watch-source');
+let player;
+let readyToSeek = false;
+let requestedEntry;
+let seekTimer;
+
+function prettyTime(seconds) {
+  const total = Math.floor(seconds);
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor(total / 60) % 60;
+  const remainder = String(total % 60).padStart(2, '0');
+  return hours ? hours + ':' + String(minutes).padStart(2, '0') + ':' + remainder : minutes + ':' + remainder;
+}
+
+function seekRequestedEntry() {
+  if (!readyToSeek || !requestedEntry) return;
+  const request = requestedEntry;
+  player.seekTo(request.seconds, true);
+  player.playVideo();
+  clearInterval(seekTimer);
+  const started = performance.now();
+  seekTimer = setInterval(() => {
+    const elapsed = (performance.now() - started) / 1000;
+    const actual = player.getCurrentTime();
+    const playbackState = player.getPlayerState();
+    if ([1, 2].includes(playbackState) && actual >= request.seconds - 1 && actual <= request.seconds + elapsed + 1) {
+      playerStatus.textContent = '已定位，播放器显示 ' + prettyTime(actual);
+      clearInterval(seekTimer);
+    } else if (elapsed > 18) {
+      playerStatus.textContent = '播放器仍在加载。若出现播放按钮，请点击继续。';
+      clearInterval(seekTimer);
+    }
+  }, 250);
+}
+
+function chooseMoment(entry) {
+  requestedEntry = entry;
+  clearInterval(seekTimer);
+  playerTitle.textContent = entry.time + ' · ' + (english ? entry.enTitle : entry.title);
+  playerStatus.textContent = '正在定位 ' + entry.time;
+  watchSource.href = video + '?t=' + entry.seconds;
+  const url = new URL(location.href);
+  url.searchParams.set('t', entry.seconds);
+  history.replaceState(null, '', url);
+  seekRequestedEntry();
+}
+
+function startPlayer() {
+  const panel = document.getElementById('player-panel');
+  panel.hidden = false;
+  document.getElementById('watch-layout').dataset.player = 'true';
+  const frame = element('iframe');
+  frame.id = 'youtube-frame';
+  frame.title = 'YouTube 播放器';
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.allowFullscreen = true;
+  const frameURL = new URL('https://www.youtube-nocookie.com/embed/' + videoId);
+  frameURL.search = new URLSearchParams({
+    enablejsapi: '1', playsinline: '1', origin: location.origin, hl: 'zh-CN'
+  });
+  frame.src = frameURL.href;
+  document.getElementById('player-frame').append(frame);
+
+  window.onYouTubeIframeAPIReady = () => {
+    player = new YT.Player(frame.id, {events: {
+      onReady() {
+        readyToSeek = true;
+        playerStatus.textContent = '点任意时间开始播放。';
+        seekRequestedEntry();
+      },
+      onAutoplayBlocked() {
+        if (requestedEntry) playerStatus.textContent = '如果 Chrome 暂停了自动播放，请按播放器的播放键。目标 ' + requestedEntry.time;
+      },
+      onError() {
+        readyToSeek = false;
+        clearInterval(seekTimer);
+        playerStatus.textContent = '嵌入播放器未能加载。可以通过下方链接打开 YouTube。';
+      }
+    }});
+  };
+  const api = element('script');
+  api.src = 'https://www.youtube.com/iframe_api';
+  api.addEventListener('error', () => { playerStatus.textContent = '嵌入播放器未能加载。可以通过下方链接打开 YouTube。'; });
+  document.head.append(api);
+}
+const tagName = tag => english ? englishNames[tag] : tag;
+const sectionName = section => english ? section.enLabel : section.label;
+const sectionSort = new Intl.Collator(english ? 'en' : 'zh');
+let mode = 'story';
+let selectedTag = null;
+
+function element(name, value, className) {
+  const item = document.createElement(name);
+  if (value) item.textContent = value;
+  if (className) item.className = className;
+  return item;
+}
+
+function normalize(value) {
+  return value.normalize('NFKC').toLowerCase().replace(/[\s·-]+/g, '');
+}
+
+sections.forEach((section, index) => {
+  section.id = 'part-' + (index + 1);
+  section.entries.forEach(entry => {
+    entry.search = normalize([entry.time, entry.title, entry.note, entry.enTitle, entry.enNote, section.label, section.enLabel,
+      ...entry.tags.flatMap(tag => [tag, aliases[tag] || ''])].join(' '));
+  });
+});
+const all = sections.flatMap(section => section.entries);
+const entriesByTag = new Map();
+for (const entry of all) {
+  for (const tag of entry.tags) {
+    if (!entriesByTag.has(tag)) entriesByTag.set(tag, []);
+    entriesByTag.get(tag).push(entry);
+  }
+}
+
+function listEntries(entries) {
+  const list = element('ol');
+  for (const entry of entries) {
+    const item = element('li', '', 'entry');
+    const jump = element('a', entry.time, 'time');
+    jump.href = (hostedPage ? '?t=' : video + '?t=') + entry.seconds;
+    if (hostedPage) {
+      jump.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        chooseMoment(entry);
+      });
+    }
+    const title = english ? entry.enTitle : entry.title;
+    jump.setAttribute('aria-label', entry.time + (english ? ' Jump to ' : ' 跳到 ') + title);
+    const body = element('div');
+    const tags = element('div', '', 'tags');
+    for (const tag of entry.tags) {
+      const button = element('button', tagName(tag), 'tag');
+      button.type = 'button';
+      button.addEventListener('click', () => {
+        mode = 'people';
+        selectedTag = tag;
+        query.value = tagName(tag);
+        render();
+        query.focus();
+      });
+      tags.append(button);
+    }
+    body.append(element('strong', title), element('p', english ? entry.enNote : entry.note, 'note'), tags);
+    const timeBlock = element('div', '', 'time-block');
+    const copy = element('button', '复制时间', 'copy-time');
+    copy.type = 'button';
+    copy.setAttribute('aria-label', copy.textContent + ' ' + entry.time);
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(entry.time);
+        status.textContent = english ? 'Copied ' + entry.time : '已复制 ' + entry.time;
+      } catch {
+        window.prompt(english ? 'Copy this timestamp' : '请复制这个时间', entry.time);
+      }
+    });
+    timeBlock.append(jump, copy);
+    item.append(timeBlock, body);
+    list.append(item);
+  }
+  return list;
+}
+
+function render() {
+  const term = normalize(query.value);
+  story.setAttribute('aria-pressed', mode === 'story');
+  people.setAttribute('aria-pressed', mode === 'people');
+  navigation.replaceChildren();
+  results.replaceChildren();
+  let matches;
+  if (mode === 'story') {
+    matches = new Set();
+    for (const section of sections) {
+      const entries = section.entries.filter(entry => entry.search.includes(term));
+      if (!entries.length) continue;
+      const heading = element('h2', sectionName(section));
+      heading.id = section.id;
+      const link = element('a', sectionName(section).split('（')[0]);
+      link.href = '#' + section.id;
+      navigation.append(link);
+      results.append(heading, listEntries(entries));
+      entries.forEach(entry => matches.add(entry));
+    }
+  } else {
+    matches = new Set();
+    const groups = [...entriesByTag.entries()].filter(([tag]) =>
+      selectedTag ? tag === selectedTag : normalize(tag + ' ' + (aliases[tag] || '')).includes(term));
+    groups.sort(([nameA, a], [nameB, b]) => b.length - a.length || sectionSort.compare(tagName(nameA), tagName(nameB)));
+    for (const [tag, entries] of groups) {
+      const group = element('details');
+      const heading = element('summary', tagName(tag));
+      const count = english ? ' · ' + entries.length + (entries.length === 1 ? ' moment' : ' moments') : ' · ' + entries.length + ' 处';
+      const detail = (english ? '' : aliases[tag] || '') + count;
+      heading.append(element('span', detail));
+      group.append(heading);
+      group.addEventListener('toggle', () => {
+        if (group.open && group.children.length === 1) group.append(listEntries(entries));
+      });
+      if (term && groups.length <= 3) group.open = true;
+      results.append(group);
+      entries.forEach(entry => matches.add(entry));
+    }
+    if (!matches.size && term) {
+      const matchingEntries = all.filter(entry => entry.search.includes(term));
+      if (matchingEntries.length) results.append(listEntries(matchingEntries));
+      matchingEntries.forEach(entry => matches.add(entry));
+    }
+  }
+  if (english) {
+    status.textContent = matches.size ? 'Showing ' + matches.size + (matches.size === 1 ? ' timestamp' : ' timestamps') : 'No matching timestamps.';
+  } else {
+    status.textContent = matches.size ? '显示 ' + matches.size + ' 个跳转点' : '没有匹配的跳转点。';
+  }
+}
+query.addEventListener('input', () => { selectedTag = null; render(); });
+document.getElementById('clear').addEventListener('click', () => {
+  query.value = '';
+  selectedTag = null;
+  render();
+  query.focus();
+});
+story.addEventListener('click', () => { mode = 'story'; selectedTag = null; render(); });
+people.addEventListener('click', () => { mode = 'people'; render(); });
+render();
+if (hostedPage) {
+  startPlayer();
+  const seconds = new URLSearchParams(location.search).get('t');
+  const initial = seconds === null ? undefined : all.find(entry => String(entry.seconds) === seconds);
+  if (initial) chooseMoment(initial);
+}
+</script>
+</html>
