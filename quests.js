@@ -116,6 +116,7 @@
   }
 
   // Use the same search field, character buttons, and player links in all three views.
+  const languageLink = document.querySelector('header a[hreflang]');
   const drawExistingView = render;
   render = function () {
     const showingQuests = mode === 'quests';
@@ -128,6 +129,12 @@
         else url.searchParams.delete('view');
         history.replaceState(null, '', url);
       }
+    }
+    if (languageLink && hostedPage) {
+      const target = new URL(languageLink.href);
+      if (showingQuests) target.searchParams.set('view', 'quests');
+      else target.searchParams.delete('view');
+      languageLink.href = target.href;
     }
     if (!showingQuests) {
       drawExistingView();
@@ -143,15 +150,6 @@
     selectedTag = null;
     render();
   });
-  const languageLink = document.querySelector('header a[hreflang]');
-  if (languageLink && hostedPage) {
-    languageLink.addEventListener('click', () => {
-      const target = new URL(languageLink.href);
-      if (mode === 'quests') target.searchParams.set('view', 'quests');
-      else target.searchParams.delete('view');
-      languageLink.href = target.href;
-    });
-  }
   if (new URLSearchParams(location.search).get('view') === 'quests') mode = 'quests';
   render();
 })();
